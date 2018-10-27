@@ -6,4 +6,4 @@ Spring Design Pattern : http://www.waitingforcode.com/spring-framework/design-pa
 ***
 Spring Boot Tutorial :https://www.tutorialspoint.com/spring_boot/spring_boot_code_structure.htm
 ***
-https://docs.spring.io/spring-boot/docs/current/reference/html/using-boot-structuring-your-code.html
+Project Structure: https://docs.spring.io/spring-boot/docs/current/reference/html/using-boot-structuring-your-code.html
